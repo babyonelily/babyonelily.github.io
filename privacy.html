@@ -15,30 +15,33 @@
 </head>
 <body>
   <h1>Privacy Policy</h1>
+  <p class="meta">Effective Date: December 29, 2026</p>
 
-  <p>This Privacy Policy explains how <strong>AI-App-Studio</strong> ("we", "our", or "us") handles information when you use the <strong>PDF Maker</strong> mobile application ("App").</p>
+  <p>This Privacy Policy explains how <strong>AI-App-Studio</strong> ("we", "our", or "us") handles information when you use the <strong>PDF Maker</strong> mobile application (package name: <code>com.offline.image.pdf.maker</code>, "App").</p>
 
-  <h2>1. Local Document Processing</h2>
-  <p>Core PDF features in the App—including converting images to PDF, converting PDF pages to images, merging PDFs, reordering or removing pages, adding passwords, and applying watermarks—are processed locally on your device. We do not operate user accounts, and we do not upload, store, or access your images or PDF documents on our own servers.</p>
-  <p>File metadata (such as file title, local path, and modification time) is stored only in a local database on your device to display your recent history.</p>
+  <h2>1. 100% Local &amp; Offline Document Processing</h2>
+  <p>All active features in the App—converting photos/images to PDF, exporting PDF pages to images, merging PDFs, reordering or removing pages, adding passwords, and applying custom watermarks—are processed completely locally and offline on your device.</p>
+  <p>We do not operate user accounts, do not upload your images or PDF documents to any server, and do not access or collect your files. File history metadata (such as file title, local path, and modification time) is stored only in a local database on your device.</p>
 
-  <h2>2. Information We Do Not Collect Directly</h2>
-  <p>We do not require account registration and do not directly collect personal information such as your name, email address, phone number, contacts, or precise location.</p>
+  <h2>2. Information We Do Not Collect</h2>
+  <p>We do not require account registration and do not collect personal or sensitive user data, including your name, email address, phone number, contacts, location, or Advertising ID. The App does not include any analytics SDKs or user tracking tools.</p>
 
-  <h2>3. Third-Party Services</h2>
-  <p>Although we do not collect personal data directly, the App integrates the following third-party services from Google, which may collect or process certain data in accordance with Google’s own policies:</p>
+  <h2>3. Advertising and In-App Purchases</h2>
+  <p>In the current release of the App:</p>
   <ul>
-    <li><strong>Google AdMob (Advertising):</strong> For non-subscribed users, the App displays ads served by Google AdMob. AdMob may automatically collect device identifiers (such as the Android Advertising ID), IP address, general diagnostic information, and ad interaction data to deliver and measure ads. You can reset or limit ad personalization in your Android device settings (<em>Settings &gt; Google &gt; Ads</em>).</li>
-    <li><strong>Google Play Billing (Subscriptions):</strong> In-app subscriptions are processed exclusively by Google Play. We do not collect or store your credit card or billing details. The App only checks your subscription entitlement status locally and with Google Play to remove ads and PDF watermarks.</li>
+    <li><strong>No Advertisements:</strong> Advertising is disabled. The App does not display ads, does not initialize any ad SDK, and does not request or access the Android Advertising ID (<code>AD_ID</code>).</li>
+    <li><strong>No Active In-App Subscriptions:</strong> In-app purchases and subscriptions are currently disabled, and all available PDF tools are free to use without payment.</li>
+    <li><strong>External Links:</strong> If you choose to tap the Privacy Policy link in the menu or use the system Share / Rate actions, your device will open your browser or Google Play outside the App.</li>
   </ul>
-  <p>For more information on how Google handles data, please review <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google’s Privacy Policy</a> and <a href="https://support.google.com/admob/answer/6128543" target="_blank" rel="noopener">How Google uses data when you use our partners' sites or apps</a>.</p>
+  <p>If future versions introduce optional advertisements or Google Play Billing subscriptions, this Privacy Policy will be updated accordingly before those changes take effect.</p>
 
-  <h2>4. App Permissions</h2>
-  <p>The App requests only permissions necessary for its features:</p>
+  <h2>4. App Permissions &amp; File Access</h2>
+  <p>The App minimizes permissions and accesses only the files you explicitly choose:</p>
   <ul>
-    <li><strong>Photos / Media / Storage</strong> (<code>READ_MEDIA_IMAGES</code>, and <code>READ_EXTERNAL_STORAGE</code> / <code>WRITE_EXTERNAL_STORAGE</code> on Android 12 and below): To select images or PDF files from your device and save generated PDFs or exported images.</li>
-    <li><strong>Camera</strong> (<code>CAMERA</code>): Used only when you choose to take a photo to convert into a PDF.</li>
-    <li><strong>Internet &amp; Network State</strong> (<code>INTERNET</code>, <code>ACCESS_NETWORK_STATE</code>, <code>ACCESS_WIFI_STATE</code>): Used to load Google AdMob ads (for free users) and verify Google Play subscription purchases.</li>
+    <li><strong>System Photo Picker &amp; File Picker (No Broad Media Permission):</strong> On Android 13 and above, image selection uses the Android System Photo Picker—the App does not request <code>READ_MEDIA_IMAGES</code> or broad photo library access. Generated PDFs and exported images are saved to your device's shared storage (such as <code>Download/PdfMaker</code> or Pictures).</li>
+    <li><strong>Legacy Storage</strong> (<code>READ_EXTERNAL_STORAGE</code> / <code>WRITE_EXTERNAL_STORAGE</code> on Android 12 and below, <code>maxSdkVersion="32"</code>): Used only on older Android versions to select images or PDFs and save your exported files locally.</li>
+    <li><strong>Camera</strong> (<code>CAMERA</code>): Optional, requested only when you choose to take a photo directly to convert into a PDF.</li>
+    <li><strong>Network Permissions</strong> (<code>INTERNET</code>, <code>ACCESS_NETWORK_STATE</code>, <code>ACCESS_WIFI_STATE</code>): Declared in the application package for system compatibility, while core PDF features operate fully offline without transmitting your documents or personal data.</li>
   </ul>
 
   <h2>5. Data Retention and Control</h2>
